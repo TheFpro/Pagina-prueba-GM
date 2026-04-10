@@ -1,23 +1,19 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import QueIncluye from "@/components/QueIncluye";
 import ComoFunciona from "@/components/ComoFunciona";
 import Juegos from "@/components/Juegos";
-import Dinamicas from "@/components/Dinamicas";
-import Paquetes from "@/components/Paquetes";
+import Servicios from "@/components/Servicios";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 const Index = () => (
-  <div className="min-h-screen">
+  <div className="min-h-screen bg-background">
     <Header />
     <Hero />
-    <QueIncluye />
     <ComoFunciona />
     <Juegos />
-    <Dinamicas />
-    <Paquetes />
+    <Servicios />
     <FinalCTA />
     <Footer />
     <WhatsAppButton />
