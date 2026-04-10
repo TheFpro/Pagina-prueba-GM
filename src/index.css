@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,34 +6,37 @@
 
 @layer base {
   :root {
-    --background: 30 24% 90%;
-    --foreground: 220 26% 14%;
-    --card: 0 0% 100%;
-    --card-foreground: 220 26% 14%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 220 26% 14%;
-    --primary: 210 32% 36%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 210 30% 70%;
-    --secondary-foreground: 210 32% 20%;
-    --muted: 30 10% 83%;
-    --muted-foreground: 220 10% 40%;
-    --accent: 42 72% 55%;
-    --accent-foreground: 220 26% 14%;
+    --background: 0 0% 7%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 11%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 11%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 0 0% 95%;
+    --primary-foreground: 0 0% 7%;
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 0 0% 90%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 0 0% 20%;
+    --accent-foreground: 0 0% 95%;
     --destructive: 355 82% 50%;
     --destructive-foreground: 0 0% 100%;
-    --border: 30 10% 80%;
-    --input: 30 10% 80%;
-    --ring: 210 32% 36%;
-    --radius: 0.75rem;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 355 82% 50%;
+    --radius: 0.5rem;
 
     --cta: 355 82% 50%;
     --cta-foreground: 0 0% 100%;
-    --surface-light: 30 24% 90%;
-    --surface-gray: 24 6% 83%;
-    --surface-dark: 210 32% 36%;
-    --surface-dark-foreground: 0 0% 100%;
-    --highlight: 42 72% 55%;
+    --cta-hover: 355 82% 42%;
+    --gm-red: 355 82% 50%;
+    --gm-dark: 0 0% 7%;
+    --gm-darker: 0 0% 4%;
+    --gm-gray: 0 0% 14%;
+    --gm-light-gray: 0 0% 55%;
+    --gm-white: 0 0% 95%;
+    --gm-glow: 355 82% 50%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -51,22 +54,32 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground font-sans;
-    font-family: 'Poppins', sans-serif;
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
   }
 }
 
 @layer components {
   .section-padding {
-    @apply px-4 py-16 md:px-8 lg:px-16 lg:py-24;
+    @apply px-4 py-20 md:px-8 lg:px-16 lg:py-28;
   }
   .container-main {
     @apply mx-auto max-w-7xl;
   }
-}
-
-@layer utilities {
-  .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+  .heading-display {
+    font-family: 'Bebas Neue', sans-serif;
+    @apply tracking-wide;
+  }
+  .glow-line {
+    @apply h-1 w-20 rounded-full;
+    background: linear-gradient(90deg, hsl(var(--gm-red)), transparent);
+  }
+  .btn-cta {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-cta px-8 py-4 text-base font-bold uppercase tracking-wider text-cta-foreground transition-all duration-300;
+  }
+  .btn-cta:hover {
+    background: hsl(var(--cta-hover));
+    @apply scale-105 shadow-lg;
+    box-shadow: 0 0 30px hsl(var(--gm-red) / 0.4);
   }
 }
