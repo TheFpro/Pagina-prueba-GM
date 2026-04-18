@@ -1,5 +1,5 @@
 import logo from "@/assets/logo-gm.png";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, Instagram } from "lucide-react";
 
 const Footer = () => (
   <footer className="border-t border-border bg-gm-darker px-4 py-12">
@@ -19,6 +19,17 @@ const Footer = () => (
             <MapPin size={14} /> Lima, Perú
           </span>
         </div>
+      </div>
+      <div className="mt-6 flex justify-center">
+        <a
+          href="https://www.instagram.com/prod.goldenmade/?utm_source=ig_web_button_share_sheet"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
+        >
+          <Instagram size={20} />
+          <span className="text-sm">@prod.goldenmade</span>
+        </a>
       </div>
       <div className="mt-8 border-t border-border pt-6 text-center text-xs text-muted-foreground">
         © {new Date().getFullYear()} GM Gymkhanas. Todos los derechos reservados.

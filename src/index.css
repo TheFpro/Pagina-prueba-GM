@@ -18,25 +18,25 @@
     --secondary-foreground: 0 0% 90%;
     --muted: 0 0% 15%;
     --muted-foreground: 0 0% 55%;
-    --accent: 0 0% 20%;
+    --accent: 200 70% 70%; /* Celeste */
     --accent-foreground: 0 0% 95%;
     --destructive: 355 82% 50%;
     --destructive-foreground: 0 0% 100%;
     --border: 0 0% 18%;
     --input: 0 0% 18%;
-    --ring: 355 82% 50%;
+    --ring: 200 70% 70%; /* Celeste */
     --radius: 0.5rem;
 
-    --cta: 355 82% 50%;
+    --cta: 30 100% 50%; /* Naranja */
     --cta-foreground: 0 0% 100%;
-    --cta-hover: 355 82% 42%;
-    --gm-red: 355 82% 50%;
+    --cta-hover: 30 100% 40%; /* Naranja más oscuro */
+    --gm-red: 30 100% 50%; /* Naranja */
     --gm-dark: 0 0% 7%;
     --gm-darker: 0 0% 4%;
     --gm-gray: 0 0% 14%;
     --gm-light-gray: 0 0% 55%;
     --gm-white: 0 0% 95%;
-    --gm-glow: 355 82% 50%;
+    --gm-glow: 200 70% 70%; /* Celeste */
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -52,6 +52,10 @@
 @layer base {
   * {
     @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
   }
   body {
     @apply bg-background text-foreground;

@@ -1,7 +1,7 @@
 import { Truck, Wrench, Gamepad2, Trophy } from "lucide-react";
 
 const steps = [
-  { icon: Truck, num: "01", title: "Llegamos", desc: "Nos dirigimos al lugar de tu evento" },
+  { icon: Truck, num: "01", title: "Vienes o Llegamos", desc: "Nos dirigimos al lugar de tu evento" },
   { icon: Wrench, num: "02", title: "Armamos", desc: "Montamos toda la estructura de juegos" },
   { icon: Gamepad2, num: "03", title: "Jugamos", desc: "Competencia de gymkhana guiada" },
   { icon: Trophy, num: "04", title: "Premiamos", desc: "Premiamos a los ganadores del evento" },

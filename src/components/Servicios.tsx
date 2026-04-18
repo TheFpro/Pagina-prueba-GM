@@ -1,12 +1,11 @@
-import { Users, Mic, Music, Camera, ShieldCheck, MapPin, Shirt, Trophy } from "lucide-react";
+import { Users, Mic, Music, Camera, ShieldCheck, Shirt, Trophy } from "lucide-react";
 
 const services = [
-  { icon: Users, title: "Animadores profesionales" },
+  { icon: Users, title: "Animadores " },
   { icon: Mic, title: "Locución en vivo" },
   { icon: Music, title: "Sonido y música" },
   { icon: Camera, title: "Fotos y video" },
   { icon: ShieldCheck, title: "Seguro de evento" },
-  { icon: MapPin, title: "Movilidad incluida" },
   { icon: Shirt, title: "Chalecos por equipo" },
   { icon: Trophy, title: "Premios y trofeos" },
 ];
@@ -20,7 +19,7 @@ const Servicios = () => (
         </h2>
         <div className="mx-auto mt-4 glow-line" />
         <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-          Todo lo que necesitas para un evento inolvidable, sin preocupaciones.
+          Todo lo que necesitas para un evento inolvidable, sin preocupaciones. No solo vamos a los lugares, ellos también pueden venir a nuestro local.
         </p>
       </div>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
